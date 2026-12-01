@@ -104,7 +104,8 @@ svg { flex: none; transition: transform .2s; }
 .fav:hover { transform: scale(1.12); }
 .fav.on { color: var(--gold); }
 .card-body { display: flex; align-items: center; gap: 10px; padding: 12px 14px 14px; }
-.brand-logo { flex: none; mix-blend-mode: screen; border-radius: 50%; }
+.brand-logo { flex: none; display: grid; place-items: center; min-width: 30px; }
+.brand-logo svg { display: block; }
 .card-info { flex: 1; min-width: 0; }
 .card-info h3 { margin: 0 0 6px; font-size: 14px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .meta { margin: 0; display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: #cfcfd3; }

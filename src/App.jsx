@@ -144,7 +144,7 @@ function CarCard({ car, mode, t, fav, toggleFav }) {
         </button>
       </div>
       <div className="card-body">
-        <img className="brand-logo" src={car.logo} alt={car.brand} style={{ width: car.logoW }} />
+        <span className="brand-logo"><car.Logo /></span>
         <div className="card-info">
           <h3>{car.name}</h3>
           <p className="meta">
